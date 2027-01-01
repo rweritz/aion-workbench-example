@@ -1,0 +1,39 @@
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+
+# BenchmarkDotNet output
+BenchmarkDotNet.Artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+coverage/
+
+# Angular and Playwright
+node_modules/
+.angular/
+dist/
+test-results/
+playwright-report/

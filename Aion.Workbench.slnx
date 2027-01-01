@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="benchmarks/Aion.Workbench.Scale/Aion.Workbench.Scale.csproj" />
+  <Project Path="src/Aion.Workbench.Api/Aion.Workbench.Api.csproj" />
+  <Project Path="src/Aion.Workbench.AppHost/Aion.Workbench.AppHost.csproj" />
+  <Project Path="src/Aion.Workbench.Migrations/Aion.Workbench.Migrations.csproj" />
+  <Project Path="src/Aion.Workbench.Persistence/Aion.Workbench.Persistence.csproj" />
+  <Project Path="src/Aion.Workbench.ServiceDefaults/Aion.Workbench.ServiceDefaults.csproj" />
+  <Project Path="src/Aion.Workbench.Worker/Aion.Workbench.Worker.csproj" />
+  <Project Path="tests/Aion.Workbench.StartupTest/Aion.Workbench.StartupTest.csproj" />
+  <Project Path="tests/Aion.Workbench.Test/Aion.Workbench.Test.csproj" />
+</Solution>
